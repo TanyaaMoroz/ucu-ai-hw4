@@ -1,0 +1,23 @@
+{
+    "teacher_model": "Qwen/Qwen3-8B",
+    "seed": 42,
+    "quantization": "nf4",
+    "thinking_mode": false,
+    "batch_size": 8,
+    "max_new_tokens": 512,
+    "original_samples": 1220,
+    "original_accuracy": 0.9549180327868853,
+    "original_correct": 1165,
+    "recovered_samples": 28,
+    "enhanced_accuracy": 0.9778688524590164,
+    "final_sft_samples": 1193,
+    "discarded_samples": 27,
+    "dataset_retention": 0.9778688524590164,
+    "skills": 29,
+    "generation_seconds": 9417.06,
+    "validation_overlap": 0,
+    "solution_sources": {
+        "qwen3_8b": 1165,
+        "algorithmic_rounding": 28
+    }
+}

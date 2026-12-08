@@ -1,0 +1,8 @@
+{
+    "seed": 42,
+    "validation_size": 0.2,
+    "stratify_by": "skill",
+    "train_samples": 1220,
+    "validation_samples": 306,
+    "num_skills": 29
+}

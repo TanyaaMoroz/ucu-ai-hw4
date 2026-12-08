@@ -1,0 +1,21 @@
+{
+    "model": "google/gemma-3-4b-it",
+    "strategy": "concise_cot",
+    "seed": 42,
+    "quantization": "nf4",
+    "compute_dtype": "float32",
+    "attention": "eager",
+    "decoding": "greedy",
+    "batch_size": 16,
+    "max_new_tokens": 512,
+    "validation_samples": 306,
+    "correct": 271,
+    "incorrect": 35,
+    "accuracy": 0.8856209150326797,
+    "parse_failures": 4,
+    "inference_seconds": 1017.2506872380001,
+    "peak_vram_gib": 7.2006354331970215,
+    "numerical_accuracy": 0.8986928104575164,
+    "format_errors": 4,
+    "mathematical_errors": 27
+}

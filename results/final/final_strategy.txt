@@ -1,0 +1,14 @@
+{
+    "selected_strategy": "qlora_selective_few_shot",
+    "primary_method": "qlora",
+    "few_shot_skills": [
+        "AVG",
+        "EQ-MUL",
+        "U-MASS",
+        "WORD-2"
+    ],
+    "total_test_samples": 3561,
+    "qlora_predictions": 3023,
+    "few_shot_predictions": 538,
+    "selection_reason": "Validation-based selective few-shot routing under computational constraints."
+}

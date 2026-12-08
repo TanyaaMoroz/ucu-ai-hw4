@@ -1,0 +1,7 @@
+model,strategy,seed,quantization,compute_dtype,attention,decoding,batch_size,max_new_tokens,validation_samples,correct,incorrect,accuracy,parse_failures,inference_seconds,peak_vram_gib,numerical_accuracy,format_errors,mathematical_errors,resumed_samples,model_short,accuracy_pct,numerical_accuracy_pct,inference_minutes
+google/gemma-3-4b-it,few_shot,42,nf4,float32,eager,greedy,16,512,306,286,20,0.934640522875817,2,1582.044941653,8.298399925231934,0.9411764705882353,2,16,0.0,Gemma,93.46,94.12,26.37
+google/gemma-3-4b-it,concise_cot,42,nf4,float32,eager,greedy,16,512,306,271,35,0.8856209150326797,4,1017.2506872380001,7.2006354331970215,0.8986928104575164,4,27,,Gemma,88.56,89.87,16.95
+INSAIT-Institute/MamayLM-Gemma-3-4B-IT-v1.0,few_shot,42,nf4,float32,eager,greedy,16,512,306,267,39,0.8725490196078431,1,1528.6158159569995,7.841221809387207,0.8856209150326797,4,34,0.0,MamayLM,87.25,88.56,25.48
+INSAIT-Institute/MamayLM-Gemma-3-4B-IT-v1.0,concise_cot,42,nf4,float32,eager,greedy,16,512,306,261,45,0.8529411764705882,5,767.24736581,6.251009464263916,0.8627450980392157,3,37,,MamayLM,85.29,86.27,12.79
+INSAIT-Institute/MamayLM-Gemma-3-4B-IT-v1.0,zero_shot,42,nf4,float32,eager,greedy,16,512,306,207,99,0.6764705882352942,3,162.42440921700017,5.592347145080566,0.6895424836601307,4,92,0.0,MamayLM,67.65,68.95,2.71
+google/gemma-3-4b-it,zero_shot,42,nf4,float32,eager,greedy,16,512,306,199,107,0.6503267973856209,1,176.49613723900006,5.592348098754883,0.6633986928104575,4,102,0.0,Gemma,65.03,66.34,2.94

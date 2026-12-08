@@ -1,0 +1,21 @@
+{
+    "model": "google/gemma-3-4b-it",
+    "method": "QLoRA",
+    "training_samples": 1193,
+    "validation_samples": 306,
+    "epochs": 1,
+    "lora_rank": 16,
+    "lora_alpha": 32,
+    "correct": 292,
+    "incorrect": 14,
+    "accuracy": 0.954248366013072,
+    "accuracy_pct": 95.42483660130719,
+    "inference_time_seconds": 1007.226178419,
+    "peak_gpu_memory_gib": 5.530190467834473,
+    "batch_size": 8,
+    "max_new_tokens": 512,
+    "numerical_accuracy": 0.9673202614379085,
+    "numerical_accuracy_pct": 96.73202614379085,
+    "numerically_correct": 296,
+    "numerical_errors": 10
+}

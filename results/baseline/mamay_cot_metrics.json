@@ -1,0 +1,21 @@
+{
+    "model": "INSAIT-Institute/MamayLM-Gemma-3-4B-IT-v1.0",
+    "strategy": "concise_cot",
+    "seed": 42,
+    "quantization": "nf4",
+    "compute_dtype": "float32",
+    "attention": "eager",
+    "decoding": "greedy",
+    "batch_size": 16,
+    "max_new_tokens": 512,
+    "validation_samples": 306,
+    "correct": 261,
+    "incorrect": 45,
+    "accuracy": 0.8529411764705882,
+    "numerical_accuracy": 0.8627450980392157,
+    "format_errors": 3,
+    "parse_failures": 5,
+    "mathematical_errors": 37,
+    "inference_seconds": 767.24736581,
+    "peak_vram_gib": 6.251009464263916
+}

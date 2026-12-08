@@ -1,0 +1,5 @@
+method,correct,total,exact_accuracy_pct
+Few-shot,286,306,93.46
+Tool Use,247,306,80.72
+QLoRA,292,306,95.42
+Selective Routing,296,306,96.73
