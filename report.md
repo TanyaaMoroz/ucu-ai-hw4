@@ -133,14 +133,13 @@ in the experiment notebooks.
 
 ### Kaggle Results
 
-| Submission | Public Accuracy |
-|---|---:|
-| Standalone QLoRA | 94.382% |
-| QLoRA + Selective Few-shot | 94.662% |
+| Selected Submission | Strategy | Public Accuracy |
+|---|---|---:|
+| submission (1).csv | Standalone QLoRA | 94.382% |
+| submission_selective.csv | QLoRA + Selective Few-shot | 94.662% |
 
-Selective routing improved public leaderboard accuracy
-by 0.280 percentage points. Private leaderboard
-performance remains unknown.
+Both submissions are selected for final evaluation
+on Kaggle's private leaderboard.
 
 ## Conclusion
 
