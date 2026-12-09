@@ -4,6 +4,7 @@ accelerate==1.15.0
 peft==0.21.2
 bitsandbytes==0.50.2
 huggingface-hub
+datasets
 pandas
 numpy
 scikit-learn
